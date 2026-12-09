@@ -1,0 +1,53 @@
+{
+  "intervalSeconds": 10,
+  "locations": {
+    "Dow's Lake": {
+      "deviceId": "dows-lake",
+      "connectionStringEnv": "DOWS_LAKE_CONNECTION_STRING",
+      "start": {
+        "iceThicknessCm": 34,
+        "surfaceTemperatureC": -6,
+        "snowAccumulationCm": 4,
+        "externalTemperatureC": -12
+      },
+      "ranges": {
+        "iceThicknessCm": [28, 40],
+        "surfaceTemperatureC": [-10, -1],
+        "snowAccumulationCm": [0, 12],
+        "externalTemperatureC": [-20, -4]
+      }
+    },
+    "Fifth Avenue": {
+      "deviceId": "fifth-avenue",
+      "connectionStringEnv": "FIFTH_AVENUE_CONNECTION_STRING",
+      "start": {
+        "iceThicknessCm": 29,
+        "surfaceTemperatureC": -2.5,
+        "snowAccumulationCm": 6,
+        "externalTemperatureC": -8
+      },
+      "ranges": {
+        "iceThicknessCm": [24, 34],
+        "surfaceTemperatureC": [-6, 1],
+        "snowAccumulationCm": [0, 15],
+        "externalTemperatureC": [-15, 0]
+      }
+    },
+    "NAC": {
+      "deviceId": "nac",
+      "connectionStringEnv": "NAC_CONNECTION_STRING",
+      "start": {
+        "iceThicknessCm": 26,
+        "surfaceTemperatureC": -0.5,
+        "snowAccumulationCm": 8,
+        "externalTemperatureC": -4
+      },
+      "ranges": {
+        "iceThicknessCm": [20, 31],
+        "surfaceTemperatureC": [-4, 3],
+        "snowAccumulationCm": [0, 18],
+        "externalTemperatureC": [-10, 4]
+      }
+    }
+  }
+}
