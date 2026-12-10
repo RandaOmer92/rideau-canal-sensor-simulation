@@ -21,14 +21,14 @@
       "deviceId": "fifth-avenue",
       "connectionStringEnv": "FIFTH_AVENUE_CONNECTION_STRING",
       "start": {
-        "iceThicknessCm": 29,
-        "surfaceTemperatureC": -2.5,
+        "iceThicknessCm": 27.5,
+        "surfaceTemperatureC": -1,
         "snowAccumulationCm": 6,
         "externalTemperatureC": -8
       },
       "ranges": {
-        "iceThicknessCm": [24, 34],
-        "surfaceTemperatureC": [-6, 1],
+        "iceThicknessCm": [25.5, 29.5],
+        "surfaceTemperatureC": [-1.8, -0.2],
         "snowAccumulationCm": [0, 15],
         "externalTemperatureC": [-15, 0]
       }
